@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subscribe to the Mitten Hockey schedule</title>
+<meta name="description" content="Add Michigan hockey games to Outlook, Google Calendar, or Apple Calendar. Times update by themselves.">
+<style>
+  :root { --ink: #000; --soft: #3d3d3d; --line: #d9d9d9; --accent: #c81a00; }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); background: #fff; font: 18px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+  a { color: inherit; }
+  h1, h2 { font-family: Newsreader, Georgia, serif; font-weight: 600; line-height: 1.15; text-wrap: balance; }
+  h1 { font-size: 38px; margin: 24px 0 12px; }
+  h2 { font-size: 25px; margin: 0 0 12px; padding-top: 14px; border-top: 3px solid var(--ink); }
+  p { margin: 0 0 16px; color: var(--soft); }
+  section { margin-top: 40px; }
+  label { display: block; font-weight: 700; margin: 28px 0 8px; }
+  select, .button { width: 100%; min-height: 52px; font: inherit; border-radius: 8px; }
+  select { padding: 0 14px; border: 1.5px solid var(--ink); background: #fff; color: var(--ink); }
+  .buttons { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; margin-top: 16px; }
+  .button { display: flex; align-items: center; justify-content: center; padding: 8px 14px; border: 1.5px solid var(--ink); background: #fff; font-weight: 600; text-decoration: none; cursor: pointer; }
+  .button.main { background: var(--ink); color: #fff; }
+  .button:hover { border-color: var(--accent); }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  #address { font-size: 16px; margin: 16px 0 0; overflow-wrap: anywhere; }
+  ol, ul { padding-left: 24px; margin: 0 0 16px; color: var(--soft); }
+  li { margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<main>
+  <a href="https://mittenhockey.net/schedule/">Mitten Hockey schedule</a>
+  <h1>Put Michigan hockey games on your calendar</h1>
+  <p>Pick a calendar and subscribe once. This week's and next week's games show up by themselves, and new times and opponents follow.</p>
+
+  <label for="feed">Which games?</label>
+  <select id="feed"><!--OPTIONS--></select>
+  <div class="buttons">
+    <a class="button main" id="outlook">Outlook for work or school</a>
+    <a class="button" id="outlookcom">Outlook.com</a>
+    <a class="button" id="google">Google Calendar</a>
+    <a class="button" id="apple">Apple Calendar</a>
+  </div>
+  <p id="address"></p>
+  <div class="buttons"><button class="button" id="copy" type="button">Copy the address</button></div>
+
+  <section>
+    <h2>If the Outlook button doesn't work</h2>
+    <ol>
+      <li>Copy the address above.</li>
+      <li>In Outlook, open the calendar and choose <b>Add calendar</b>.</li>
+      <li>Choose <b>Subscribe from web</b>, paste the address, and choose <b>Import</b>.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Good to know</h2>
+    <ul>
+      <li>Your calendar app decides how often it checks for changes. Outlook usually takes about four hours, and sometimes more than a day. On game day, check the <a href="https://mittenhockey.net/schedule/">schedule page</a>.</li>
+      <li>Games show as free time, so they never block your calendar. Each one is set to two and a half hours.</li>
+      <li>A game with no start time yet appears as an all-day event marked "time TBD."</li>
+      <li>To stop, remove the calendar in your calendar app.</li>
+    </ul>
+  </section>
+</main>
+<script>
+  const pick = document.getElementById("feed"), el = id => document.getElementById(id);
+  function show() {
+    const url = "<!--SITE-->/" + pick.value + ".ics", name = pick.selectedOptions[0].dataset.name;
+    const webcal = url.replace("https:", "webcal:"), q = encodeURIComponent;
+    el("outlook").href = `https://outlook.office.com/calendar/0/addfromweb?url=${q(url)}&name=${q(name)}`;
+    el("outlookcom").href = `https://outlook.live.com/calendar/0/addfromweb?url=${q(url)}&name=${q(name)}`;
+    el("google").href = `https://calendar.google.com/calendar/r?cid=${q(webcal)}`;
+    el("apple").href = webcal;
+    el("address").textContent = url;
+    el("copy").textContent = "Copy the address";
+  }
+  const asked = new URLSearchParams(location.search).get("team");
+  if (asked && [...pick.options].some(o => o.value === asked)) pick.value = asked;
+  pick.addEventListener("change", show);
+  el("copy").addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(el("address").textContent); el("copy").textContent = "Copied"; }
+    catch { getSelection().selectAllChildren(el("address")); el("copy").textContent = "Selected. Now copy it."; }
+  });
+  show();
+</script>
+</body>
+</html>
