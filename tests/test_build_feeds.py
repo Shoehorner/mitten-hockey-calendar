@@ -10,6 +10,7 @@ import build_feeds as b
 
 PAGE = json.loads((Path(__file__).parent / "fixtures/page-2026-12-26.json").read_text())
 MARKUP = PAGE["content"]["rendered"]
+TOURNAMENTS = json.loads((Path(__file__).parent / "fixtures/page-2026-12-26-tournaments.json").read_text())["content"]["rendered"]
 NEAR = date(2026, 12, 26)
 NOW = datetime(2026, 12, 26, 18, 0, tzinfo=timezone.utc)
 LATER = datetime(2026, 12, 27, 18, 0, tzinfo=timezone.utc)
@@ -46,14 +47,6 @@ class ReadPage(unittest.TestCase):
     def test_an_empty_page_stops_the_run(self):
         with self.assertRaises(b.PageError):
             b.read_page("<p>Down for maintenance</p>", NEAR)
-
-    def test_tournament_card_with_prospects(self):
-        card = ("<strong style='font-size:18px'>1:00 PM</strong><span style='border:1.5px solid #000;'>World Juniors</span>"
-                "<div style='font-family:x;font-size:21px;'>Sweden vs. Slovakia</div>"
-                "<div style='font-size:14px;color:#4a4a4a;margin-top:4px'>Arena, City</div>"
-                "<div style='font-size:14px;color:#4a4a4a;margin-top:4px'>Red Wings prospects: Eddie Genborg (Sweden)</div>")
-        g = b.read_card(card, NEAR)
-        self.assertEqual((g["venue"], g["who"]), ("Arena, City", "Red Wings prospects: Eddie Genborg (Sweden)"))
 
 
 class Steady(unittest.TestCase):
@@ -124,6 +117,30 @@ class Calendars(unittest.TestCase):
         self.assertTrue(all(len(line.encode()) <= 75 for line in ics.split("\r\n")))
         self.assertNotIn("\n", ics.replace("\r\n", ""))
         self.assertEqual(ics.count("BEGIN:VEVENT"), ics.count("TRANSP:TRANSPARENT"))
+
+
+class Tournaments(unittest.TestCase):
+    def setUp(self):
+        self.games = run(TOURNAMENTS)
+
+    def test_they_go_in_the_international_feed(self):
+        chosen = next(g for n, _, g in b.feeds(self.games) if n == "international")
+        self.assertEqual((len(self.games), len(chosen)), (63, 21))
+
+    def test_prospects_are_in_the_notes(self):
+        ics = unfolded(b.calendar("x", self.games))
+        self.assertIn("Group A\\nRed Wings prospects: Victor Plante (USA)\\, Eddie Genborg (Sweden)\\nWatch: NHL Network", ics)
+
+    def test_games_with_the_same_title_stay_apart(self):
+        starts = [g["start"] for g in self.games.values() if g["title"] == "Quarterfinal: opponents TBD"]
+        self.assertEqual(starts, ["1:00 PM", "3:30 PM", "6:00 PM", "8:30 PM"])
+
+    def test_adding_tournaments_leaves_other_games_alone(self):
+        before = run()
+        after = run(TOURNAMENTS, before, LATER)
+        self.assertEqual({u: after[u]["start"] for u in before}, {u: g["start"] for u, g in before.items()})
+        # One Red Wings preview was published in between, so only that event changed.
+        self.assertEqual([u for u in before if after[u]["sequence"]], ["2026-12-26-red-wings"])
 
 
 if __name__ == "__main__":
