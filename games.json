@@ -49,19 +49,19 @@
  },
  "2026-12-26-spengler-cup-u-s-collegiate-selects-vs-fr-lunda": {
   "date": "2026-12-26",
-  "when": "2:15 PM",
+  "when": "Final",
   "level": "Spengler Cup",
   "title": "U.S. Collegiate Selects vs. Frölunda",
   "tv": "ESPN+",
-  "result": "",
+  "result": "Frölunda 4–3",
   "note": "Group Cattini",
   "venue": "Eisstadion Davos, Davos, Switzerland",
   "who": "Red Wings prospect: Michael Hage (Michigan)",
   "link": "",
   "cta": "",
   "start": "2:15 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261226T220259Z",
+  "sequence": 1
  },
  "2026-12-26-world-juniors-canada-vs-switzerland": {
   "date": "2026-12-26",
@@ -81,19 +81,19 @@
  },
  "2026-12-26-world-juniors-czechia-vs-norway": {
   "date": "2026-12-26",
-  "when": "1:00 PM",
+  "when": "Final",
   "level": "World Juniors",
   "title": "Czechia vs. Norway",
   "tv": "NHL Network",
-  "result": "",
+  "result": "Czechia 8–3",
   "note": "Group B",
   "venue": "Rogers Place, Edmonton, Alta.",
   "who": "Red Wings prospect: Michal Orsulak (Czechia)",
-  "link": "https://mittenhockey.net/2026/12/26/world-juniors-open-today-22-players-michigan-teams-red-wings/",
-  "cta": "Preview",
+  "link": "",
+  "cta": "",
   "start": "1:00 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261226T220259Z",
+  "sequence": 1
  },
  "2026-12-26-world-juniors-sweden-vs-finland": {
   "date": "2026-12-26",
@@ -141,6 +141,22 @@
   "cta": "",
   "start": "4:00 PM",
   "changed": "20261226T213451Z",
+  "sequence": 0
+ },
+ "2026-12-27-spengler-cup-u-s-collegiate-selects-vs-davos": {
+  "date": "2026-12-27",
+  "when": "2:15 PM",
+  "level": "Spengler Cup",
+  "title": "U.S. Collegiate Selects vs. Davos",
+  "tv": "ESPN+",
+  "result": "",
+  "note": "Group Cattini",
+  "venue": "Eisstadion Davos, Davos, Switzerland",
+  "who": "Red Wings prospect: Michael Hage (Michigan)",
+  "link": "",
+  "cta": "",
+  "start": "2:15 PM",
+  "changed": "20261226T220259Z",
   "sequence": 0
  },
  "2026-12-27-walleye": {
