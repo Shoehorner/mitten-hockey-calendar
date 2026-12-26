@@ -163,6 +163,29 @@ def game_id(g, taken):
     return uid
 
 
+def placeholder_start(g, saved, games):
+    """The start time of the "opponents TBD" event that a finished game replaces.
+
+    Needed only when a tournament game is named and finished between two runs.
+    """
+    showing = {(o["date"], o["venue"], o["when"]) for o in games}
+    slots = [o for o in saved.values()
+             if o["title"].endswith("opponents TBD") and o["start"]
+             and (o["date"], o["venue"], o["level"]) == (g["date"], g["venue"], g["level"])
+             and (o["date"], o["venue"], o["start"]) not in showing]
+    # With two candidates, guessing could show the wrong time.
+    return slots[0]["start"] if len(slots) == 1 else ""
+
+
+def start_time(g, old, saved, games):
+    """A finished card shows "Final" where its start time was, so remember it."""
+    if g["when"] == "TBD":
+        return ""
+    if g["when"] != "Final":
+        return g["when"]
+    return (old or {}).get("start") or placeholder_start(g, saved, games)
+
+
 def merge(saved, first, last, games, now):
     """Fold today's page into the saved games. Past games stay for a while."""
     cutoff = (now.astimezone(EASTERN).date() - timedelta(KEEP_PAST_DAYS)).isoformat()
@@ -172,9 +195,7 @@ def merge(saved, first, last, games, now):
     for g in games:
         uid = game_id(g, fresh)
         old = saved.get(uid)
-        g = dict(g)
-        # A finished card shows "Final" where the start time was, so remember it.
-        g["start"] = g["when"] if g["when"] not in ("Final", "TBD") else (old or {}).get("start", "") if g["when"] == "Final" else ""
+        g = {**g, "start": start_time(g, old, saved, games)}
         if old and {k: v for k, v in old.items() if k not in ("changed", "sequence")} == g:
             g["changed"], g["sequence"] = old["changed"], old["sequence"]
         else:
@@ -291,6 +312,9 @@ def main(argv=None):
     merged = merge(saved, first, last, games, datetime.now(timezone.utc))
     for level in sorted({g["level"] for g in games} - set(GROUP_BY_BADGE)):
         print(f"New level {level!r}: its games are only in the every-game feed until it is added to GROUPS")
+    for uid, g in merged.items():
+        if g["when"] == "Final" and not g["start"]:
+            print(f"No start time for {uid}: it shows as all day until its \"start\" is filled in in {state}")
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     for name, title, chosen in feeds(merged):

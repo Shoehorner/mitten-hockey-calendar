@@ -142,6 +142,24 @@ class Tournaments(unittest.TestCase):
         # One Red Wings preview was published in between, so only that event changed.
         self.assertEqual([u for u in before if after[u]["sequence"]], ["2026-12-26-red-wings"])
 
+    def finish(self, before, slot, final):
+        """The page after `slot` (time, venue) has become a finished game."""
+        first, last, games = b.read_page(TOURNAMENTS, NEAR)
+        for g in games:
+            if (g["title"], g["when"], g["venue"]) == ("Quarterfinal: opponents TBD", *slot):
+                g.update(title=final, when="Final", result="Sweden 4–2")
+        return next(g for g in b.merge(before, first, last, games, LATER).values() if g["title"] == final)
+
+    def test_a_game_named_and_finished_between_runs_keeps_its_time(self):
+        slot = ("6:00 PM", "Marchant Crane Centrium, Red Deer, Alta.")
+        self.assertEqual(self.finish(self.games, slot, "Sweden vs. Czechia")["start"], "6:00 PM")
+
+    def test_every_game_on_the_page_keeps_its_time_after_the_final(self):
+        first, last, games = b.read_page(TOURNAMENTS, NEAR)
+        done = [{**g, "when": "Final" if g["when"] != "TBD" else "TBD"} for g in games]
+        after = b.merge(self.games, first, last, done, LATER)
+        self.assertEqual({u: g["start"] for u, g in after.items()}, {u: g["start"] for u, g in self.games.items()})
+
 
 if __name__ == "__main__":
     unittest.main()
