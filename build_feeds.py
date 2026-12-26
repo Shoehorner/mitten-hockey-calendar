@@ -26,23 +26,24 @@ EASTERN = ZoneInfo("America/Detroit")
 GAME_LENGTH = timedelta(hours=2, minutes=30)
 KEEP_PAST_DAYS = 30
 
-# Exact names used in game titles -> team feed.
+# File name (people subscribe to these, so they must not change) -> name people see, and the exact
+# names used in game titles.
 TEAMS = {
-    "red-wings": ("Red Wings", ["Red Wings"]),
-    "clutch": ("Clutch", ["Clutch"]),
-    "griffins": ("Griffins", ["Griffins"]),
-    "walleye": ("Walleye", ["Walleye"]),
-    "michigan": ("Michigan", ["Michigan"]),
-    "michigan-state": ("Michigan State", ["Michigan State"]),
-    "western-michigan": ("Western Michigan", ["Western Michigan"]),
-    "michigan-tech": ("Michigan Tech", ["Michigan Tech"]),
-    "northern-michigan": ("Northern Michigan", ["Northern Michigan"]),
-    "ferris-state": ("Ferris State", ["Ferris State"]),
-    "lake-superior-state": ("Lake Superior State", ["Lake Superior State"]),
-    "lumberjacks": ("Lumberjacks", ["Lumberjacks", "Muskegon Lumberjacks"]),
-    "ntdp": ("NTDP", ["NTDP", "NTDP U18", "NTDP U17"]),
-    "firebirds": ("Firebirds", ["Firebirds", "Flint Firebirds"]),
-    "spirit": ("Spirit", ["Spirit", "Saginaw Spirit"]),
+    "red-wings": ("Detroit Red Wings", ["Red Wings"]),
+    "clutch": ("Detroit Clutch", ["Clutch"]),
+    "griffins": ("Grand Rapids Griffins", ["Griffins"]),
+    "walleye": ("Toledo Walleye", ["Walleye"]),
+    "michigan": ("Michigan Wolverines", ["Michigan"]),
+    "michigan-state": ("Michigan State Spartans", ["Michigan State"]),
+    "western-michigan": ("Western Michigan Broncos", ["Western Michigan"]),
+    "michigan-tech": ("Michigan Tech Huskies", ["Michigan Tech"]),
+    "northern-michigan": ("Northern Michigan Wildcats", ["Northern Michigan"]),
+    "ferris-state": ("Ferris State Bulldogs", ["Ferris State"]),
+    "lake-superior-state": ("Lake Superior State Lakers", ["Lake Superior State"]),
+    "lumberjacks": ("Muskegon Lumberjacks", ["Lumberjacks", "Muskegon Lumberjacks"]),
+    "ntdp": ("USA Hockey NTDP", ["NTDP", "NTDP U18", "NTDP U17"]),
+    "firebirds": ("Flint Firebirds", ["Firebirds", "Flint Firebirds"]),
+    "spirit": ("Saginaw Spirit", ["Spirit", "Saginaw Spirit"]),
 }
 TEAM_BY_NAME = {n: key for key, (_, names) in TEAMS.items() for n in names}
 

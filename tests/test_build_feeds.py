@@ -112,6 +112,14 @@ class Calendars(unittest.TestCase):
         for name in ("firebirds", "spirit"):
             self.assertIn("SUMMARY:Saginaw Spirit at Flint Firebirds", unfolded(self.ics(name)))
 
+    def test_file_names_never_change_and_teams_use_full_names(self):
+        names = {n: t for n, t, _ in b.feeds({})}
+        self.assertEqual(" ".join(names), "all pro college juniors international red-wings clutch griffins walleye "
+                         "michigan michigan-state western-michigan michigan-tech northern-michigan ferris-state "
+                         "lake-superior-state lumberjacks ntdp firebirds spirit")
+        self.assertEqual(names["michigan"], "Mitten Hockey: Michigan Wolverines")
+        self.assertIn(">Michigan Wolverines</option>", b.subscribe_page())
+
     def test_lines_are_short_and_events_are_free(self):
         ics = self.ics("all")
         self.assertTrue(all(len(line.encode()) <= 75 for line in ics.split("\r\n")))
