@@ -5,7 +5,7 @@ Calendar feeds for the games on the [Mitten Hockey schedule](https://mittenhocke
 ## How it works
 
 1. The Schedule page is updated three times a day. This repo doesn't change that page or decide what is on it.
-2. Every hour, [update.yml](.github/workflows/update.yml) runs [build_feeds.py](build_feeds.py). It reads the public page and turns each game into a calendar event.
+2. When the page changes, Mitten Hockey's server starts [update.yml](.github/workflows/update.yml), which runs [build_feeds.py](build_feeds.py). It reads the public page and turns each game into a calendar event. GitHub's own hourly timer is a backup, because it often runs late or not at all.
 3. If anything changed, it publishes the calendars and the subscribe page to GitHub Pages, then saves the games in `games.json`.
 
 There is one calendar for every game, four for groups (pro, college, juniors and NTDP, and international), and one per team.
@@ -23,7 +23,7 @@ There is one calendar for every game, four for groups (pro, college, juniors and
 ## When something changes
 
 - **New league or tournament label on the page:** add it to `GROUPS` in `build_feeds.py`. Until then, its games are only in the every-game calendar.
-- **New look for the game cards:** the tests and the hourly run fail until `read_card` is updated.
+- **New look for the game cards:** the tests and the update fail until `read_card` is updated.
 - **Summer:** GitHub turns off the hourly run after 60 days with no change to the repo. Turn it back on under Actions before the season.
 - **Address:** people subscribe to `calendar.mittenhockey.net`. Never change it or rename a calendar file.
 
