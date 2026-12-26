@@ -15,6 +15,7 @@ There is one calendar for every game, four for groups (pro, college, juniors and
 - **If the page can't be read in full, nothing changes.** The number of games found must match the number the page gives for each day. A failed run emails the repo's owner, and the last good calendars stay up.
 - **A game keeps its ID** when its time, opponent, or broadcast changes, so calendars update the event instead of adding a second one.
 - **Times** are read as Eastern and saved as UTC, so daylight saving time is handled.
+- **Finished games keep their start time.** The page replaces it with "Final," so the job remembers it in `games.json`. If the job never saw a game before its final, the run's log says so, and the time can be filled in there by hand.
 - **No start time yet:** the game is an all-day event marked "time TBD."
 - **Scores** go in the event's notes, not its title.
 - Games show as free time and last two and a half hours. Past games stay for 30 days.
