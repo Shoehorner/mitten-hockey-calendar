@@ -1,8 +1,11 @@
 name: Update the calendars
 
 on:
+  # Mitten Hockey's server sends this within minutes of a change to the Schedule page.
+  repository_dispatch:
+    types: [schedule-changed]
   schedule:
-    # Every hour at :52, so a new Schedule page (5:35 AM, 4:35 PM, and 10:35 PM ET) is picked up soon after.
+    # A backup. GitHub's timer often runs hours late or skips a run.
     - cron: "52 * * * *"
   workflow_dispatch:
   push:
