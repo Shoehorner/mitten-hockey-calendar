@@ -154,7 +154,7 @@ def teams_in(title):
 
 def game_id(g, taken):
     """The same game keeps its id when its time, opponent, or TV changes."""
-    slug = "-".join(teams_in(g["title"])) or re.sub(r"[^a-z0-9]+", "-", f"{g['level']} {g['note']} {g['title']}".lower()).strip("-")
+    slug = "-".join(teams_in(g["title"])) or re.sub(r"[^a-z0-9]+", "-", f"{g['level']} {g['title']}".lower()).strip("-")
     base = uid = f"{g['date']}-{slug}"
     n = 1
     while uid in taken:
