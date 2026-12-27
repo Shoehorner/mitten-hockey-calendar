@@ -93,24 +93,24 @@ def read_card(card, day):
     g = {
         "date": day.isoformat(),
         "when": find(r"<strong[^>]*>(.*?)</strong>", card),
-        "level": find(r"<span style='[^']*border:1\.5px solid[^']*'>(.*?)</span>", card),
-        "title": find(r"<div style='[^']*font-size:21px[^']*'>(.*?)</div>", card),
-        "tv": find(r"<span style='font-size:14px;color:#333'>(.*?)</span>", card),
+        "level": find(r"<span (?:class='mh-l'|style='[^']*border:1\.5px solid[^']*')>(.*?)</span>", card),
+        "title": find(r"<div (?:class='mh-t'|style='[^']*font-size:21px[^']*')>(.*?)</div>", card),
+        "tv": find(r"<span (?:class='mh-tv'|style='font-size:14px;color:#333')>(.*?)</span>", card),
         "result": "", "note": "", "venue": "", "who": "", "link": "", "cta": "",
     }
-    for pill in re.findall(r"<span style='[^']*font-size:13px;font-weight:700;background:#fff[^']*'>(.*?)</span>", card, re.S):
+    for pill in re.findall(r"<span (?:class='mh-p'|style='[^']*font-size:13px;font-weight:700;background:#fff[^']*')>(.*?)</span>", card, re.S):
         pill = text(pill)
         is_score = re.search(r"\d+[–-]\d+( \([^)]*\))?$", pill)
         g["result" if is_score and g["when"] == "Final" else "note"] = pill
     # The small lines under the title: the venue, then any Red Wings prospects.
-    after_title = re.split(r"<div style='[^']*font-size:21px", card, maxsplit=1)[-1]
-    for line in re.findall(r"<div style='font-size:[^']*'>(.*?)</div>", after_title, re.S):
+    after_title = re.split(r"<div (?:class='mh-t'|style='[^']*font-size:21px)", card, maxsplit=1)[-1]
+    for line in re.findall(r"<div (?:class='mh-[vw]'|style='font-size:[^']*')>(.*?)</div>", after_title, re.S):
         line = text(line)
         if line.startswith("Red Wings prospect"):
             g["who"] = line
         elif not g["venue"]:
             g["venue"] = line
-    link = re.search(r"<a href='([^']+)'[^>]*>(.*?)</a>", card, re.S)
+    link = re.search(r"<a href='([^'#][^']*)' (?:class='mh-a'|style='font-size:15px[^']*')>(.*?)</a>", card, re.S)
     if link:
         g["link"], g["cta"] = html.unescape(link.group(1)), text(link.group(2)).rstrip(" ›")
     if not (g["when"] and g["title"] and g["level"]):
@@ -122,7 +122,7 @@ def read_card(card, day):
 
 def read_page(markup, near):
     """Return (first day shown, last day shown, games)."""
-    m = re.search(r"font-size:17px;font-weight:700'>([^<]+)</span>", markup)
+    m = re.search(r"<span [^>]*>([A-Z][a-z]+\.? \d{1,2}–[^<]+)</span>", markup)
     if not m or "–" not in m.group(1):
         raise PageError("Can't find the two-week date range at the top of the page")
     first = page_day(html.unescape(m.group(1)).split("–")[0], near)
@@ -136,7 +136,7 @@ def read_page(markup, near):
         day = page_day(heading, near)
         if not first <= day <= last or day.strftime("%A") != heading.split(",")[0]:
             raise PageError(f"{heading!r} doesn't fit the page's dates")
-        cards = re.split(r"(?=<div style='display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px)", block)
+        cards = re.split(r"(?=<div (?:class='mh-c'|style='display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px))", block)
         said = re.search(r">(\d+) games?</span>", cards[0])
         if (int(said.group(1)) if said else 0) != len(cards) - 1:
             raise PageError(f"{heading}: the page says {said.group(1) if said else 0} games, but {len(cards) - 1} were found")
