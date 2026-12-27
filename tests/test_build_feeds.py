@@ -49,6 +49,21 @@ class ReadPage(unittest.TestCase):
             b.read_page("<p>Down for maintenance</p>", NEAR)
 
 
+class ClassMarkup(unittest.TestCase):
+    """The page since Dec. 27, 2026: repeated card styles are classes in the site's Additional CSS."""
+
+    def setUp(self):
+        page = json.loads((Path(__file__).parent / "fixtures/page-2026-12-27-classes.json").read_text())
+        self.first, self.last, self.games = b.read_page(page["content"]["rendered"], date(2026, 12, 27))
+
+    def test_every_game(self):
+        self.assertEqual(len(self.games), 64)
+        self.assertTrue(all(g["title"] and g["level"] and g["when"] for g in self.games))
+
+    def test_the_dates_link_is_not_a_game_link(self):
+        self.assertFalse([g for g in self.games if "Back to dates" in g["cta"]])
+
+
 class Steady(unittest.TestCase):
     def test_same_page_changes_nothing(self):
         first = run()
