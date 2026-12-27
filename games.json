@@ -57,11 +57,11 @@
   "note": "Group Cattini",
   "venue": "Eisstadion Davos, Davos, Switzerland",
   "who": "Red Wings prospect: Michael Hage (Michigan)",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/27/red-wings-prospect-michael-hage-of-michigan-scores-in-spengler-cup-opener-set-up-by-jayden-perron/",
+  "cta": "Recap",
   "start": "2:15 PM",
-  "changed": "20261226T220259Z",
-  "sequence": 1
+  "changed": "20261227T214013Z",
+  "sequence": 2
  },
  "2026-12-26-world-juniors-canada-vs-switzerland": {
   "date": "2026-12-26",
@@ -137,27 +137,27 @@
   "note": "",
   "venue": "Allstate Arena, Rosemont, Ill.",
   "who": "",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/27/griffins-game-preview-at-wolves-dec-27-power-play-goal/",
+  "cta": "Preview",
   "start": "4:00 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261227T214013Z",
+  "sequence": 1
  },
  "2026-12-27-spengler-cup-u-s-collegiate-selects-vs-davos": {
   "date": "2026-12-27",
-  "when": "2:15 PM",
+  "when": "Final",
   "level": "Spengler Cup",
   "title": "U.S. Collegiate Selects vs. Davos",
   "tv": "ESPN+",
-  "result": "",
+  "result": "U.S. Collegiate Selects 11–1",
   "note": "Group Cattini",
   "venue": "Eisstadion Davos, Davos, Switzerland",
   "who": "Red Wings prospect: Michael Hage (Michigan)",
   "link": "",
   "cta": "",
   "start": "2:15 PM",
-  "changed": "20261226T220259Z",
-  "sequence": 0
+  "changed": "20261227T214013Z",
+  "sequence": 1
  },
  "2026-12-27-walleye": {
   "date": "2026-12-27",
@@ -177,19 +177,19 @@
  },
  "2026-12-27-world-juniors-latvia-vs-czechia": {
   "date": "2026-12-27",
-  "when": "1:00 PM",
+  "when": "Final",
   "level": "World Juniors",
   "title": "Latvia vs. Czechia",
   "tv": "NHL Network",
-  "result": "",
+  "result": "Czechia 4–1",
   "note": "Group B",
   "venue": "Rogers Place, Edmonton, Alta.",
   "who": "Red Wings prospect: Michal Orsulak (Czechia)",
   "link": "",
   "cta": "",
   "start": "1:00 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261227T214013Z",
+  "sequence": 1
  },
  "2026-12-27-world-juniors-slovakia-vs-sweden": {
   "date": "2026-12-27",
