@@ -113,19 +113,19 @@
  },
  "2026-12-26-world-juniors-usa-vs-germany": {
   "date": "2026-12-26",
-  "when": "8:30 PM",
+  "when": "Final",
   "level": "World Juniors",
   "title": "USA vs. Germany",
   "tv": "NHL Network",
-  "result": "",
+  "result": "USA 6–3",
   "note": "Group A",
   "venue": "Marchant Crane Centrium, Red Deer, Alta.",
   "who": "Red Wings prospect: Victor Plante (USA)",
-  "link": "https://mittenhockey.net/2026/12/26/world-juniors-open-today-22-players-michigan-teams-red-wings/",
-  "cta": "Preview",
+  "link": "https://mittenhockey.net/2026/12/26/chase-reid-sean-barnhill-cole-mckinney-score-team-usa-world-juniors-opener/",
+  "cta": "Recap",
   "start": "8:30 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261227T104423Z",
+  "sequence": 1
  },
  "2026-12-27-griffins": {
   "date": "2026-12-27",
