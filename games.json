@@ -33,19 +33,19 @@
  },
  "2026-12-26-red-wings": {
   "date": "2026-12-26",
-  "when": "7:00 PM",
+  "when": "Final",
   "level": "NHL",
   "title": "Red Wings at Predators",
   "tv": "Detroit SportsNet",
-  "result": "",
+  "result": "L 3–1",
   "note": "",
   "venue": "Bridgestone Arena, Nashville, Tenn.",
   "who": "",
-  "link": "https://mittenhockey.net/2026/12/26/red-wings-game-preview-at-predators-dec-26/",
-  "cta": "Preview",
+  "link": "https://mittenhockey.net/2026/12/26/red-wings-game-recap-at-predators-dec-26-michal-postava-makes-a-career-high-36-saves/",
+  "cta": "Recap",
   "start": "7:00 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261227T034357Z",
+  "sequence": 1
  },
  "2026-12-26-spengler-cup-u-s-collegiate-selects-vs-fr-lunda": {
   "date": "2026-12-26",
@@ -65,19 +65,19 @@
  },
  "2026-12-26-world-juniors-canada-vs-switzerland": {
   "date": "2026-12-26",
-  "when": "6:00 PM",
+  "when": "Final",
   "level": "World Juniors",
   "title": "Canada vs. Switzerland",
   "tv": "NHL Network",
-  "result": "",
+  "result": "Canada 7–3",
   "note": "Group B",
   "venue": "Rogers Place, Edmonton, Alta.",
   "who": "",
-  "link": "https://mittenhockey.net/2026/12/26/world-juniors-open-today-22-players-michigan-teams-red-wings/",
-  "cta": "Preview",
+  "link": "",
+  "cta": "",
   "start": "6:00 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261227T034357Z",
+  "sequence": 1
  },
  "2026-12-26-world-juniors-czechia-vs-norway": {
   "date": "2026-12-26",
@@ -97,19 +97,19 @@
  },
  "2026-12-26-world-juniors-sweden-vs-finland": {
   "date": "2026-12-26",
-  "when": "3:30 PM",
+  "when": "Final",
   "level": "World Juniors",
   "title": "Sweden vs. Finland",
   "tv": "NHL Network",
-  "result": "",
+  "result": "Finland 5–2",
   "note": "Group A",
   "venue": "Marchant Crane Centrium, Red Deer, Alta.",
   "who": "Red Wings prospect: Eddie Genborg (Sweden)",
-  "link": "https://mittenhockey.net/2026/12/26/world-juniors-open-today-22-players-michigan-teams-red-wings/",
-  "cta": "Preview",
+  "link": "",
+  "cta": "",
   "start": "3:30 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261227T034357Z",
+  "sequence": 1
  },
  "2026-12-26-world-juniors-usa-vs-germany": {
   "date": "2026-12-26",
