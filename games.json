@@ -129,19 +129,19 @@
  },
  "2026-12-27-griffins": {
   "date": "2026-12-27",
-  "when": "4:00 PM",
+  "when": "Final",
   "level": "AHL",
   "title": "Griffins at Chicago Wolves",
   "tv": "FloHockey",
-  "result": "",
+  "result": "W 4–1",
   "note": "",
   "venue": "Allstate Arena, Rosemont, Ill.",
   "who": "",
-  "link": "https://mittenhockey.net/2026/12/27/griffins-game-preview-at-wolves-dec-27-power-play-goal/",
-  "cta": "Preview",
+  "link": "https://mittenhockey.net/2026/12/27/griffins-game-recap-at-wolves-dec-27-samuel-montembeault-34-saves/",
+  "cta": "Recap",
   "start": "4:00 PM",
-  "changed": "20261227T214013Z",
-  "sequence": 1
+  "changed": "20261228T034036Z",
+  "sequence": 2
  },
  "2026-12-27-spengler-cup-u-s-collegiate-selects-vs-davos": {
   "date": "2026-12-27",
@@ -153,27 +153,27 @@
   "note": "Group Cattini",
   "venue": "Eisstadion Davos, Davos, Switzerland",
   "who": "Red Wings prospect: Michael Hage (Michigan)",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/27/michael-hage-three-points-jayden-perron-four-davos-spengler-cup/",
+  "cta": "Recap",
   "start": "2:15 PM",
-  "changed": "20261227T214013Z",
-  "sequence": 1
+  "changed": "20261228T034036Z",
+  "sequence": 2
  },
  "2026-12-27-walleye": {
   "date": "2026-12-27",
-  "when": "5:15 PM",
+  "when": "Final",
   "level": "ECHL",
   "title": "Walleye vs. Indy Fuel",
   "tv": "FloHockey",
-  "result": "",
+  "result": "W 4–3",
   "note": "",
   "venue": "Huntington Center, Toledo, Ohio",
   "who": "",
   "link": "",
   "cta": "",
   "start": "5:15 PM",
-  "changed": "20261227T124122Z",
-  "sequence": 1
+  "changed": "20261228T034036Z",
+  "sequence": 2
  },
  "2026-12-27-world-juniors-latvia-vs-czechia": {
   "date": "2026-12-27",
@@ -193,19 +193,19 @@
  },
  "2026-12-27-world-juniors-slovakia-vs-sweden": {
   "date": "2026-12-27",
-  "when": "3:30 PM",
+  "when": "Final",
   "level": "World Juniors",
   "title": "Slovakia vs. Sweden",
   "tv": "NHL Network",
-  "result": "",
+  "result": "Sweden 5–2",
   "note": "Group A",
   "venue": "Marchant Crane Centrium, Red Deer, Alta.",
   "who": "Red Wings prospects: Michal Svrček (Slovakia), Michal Pradel (Slovakia), Eddie Genborg (Sweden)",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/27/red-wings-prospect-eddie-genborg-hat-trick-sweden-world-juniors/",
+  "cta": "Recap",
   "start": "3:30 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261228T034036Z",
+  "sequence": 1
  },
  "2026-12-28-clutch": {
   "date": "2026-12-28",
