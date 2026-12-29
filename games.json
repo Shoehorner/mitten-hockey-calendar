@@ -233,11 +233,11 @@
   "note": "Empire State Holiday Invitational",
   "venue": "UBS Arena, Elmont, N.Y.",
   "who": "",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/29/ferris-state-game-recap-vs-st-lawrence-dec-28-nicholas-johnson-scores-his-first-college-goal-at-ubs-arena/",
+  "cta": "Recap",
   "start": "3:00 PM",
-  "changed": "20261229T034154Z",
-  "sequence": 1
+  "changed": "20261229T214327Z",
+  "sequence": 2
  },
  "2026-12-28-firebirds-spirit": {
   "date": "2026-12-28",
@@ -249,11 +249,11 @@
   "note": "",
   "venue": "Dort Financial Center, Flint",
   "who": "",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/29/firebirds-game-recap-vs-spirit-dec-28-jimmy-lombardi-i-75-divide-cup/",
+  "cta": "Recap",
   "start": "7:00 PM",
-  "changed": "20261229T034154Z",
-  "sequence": 2
+  "changed": "20261229T214327Z",
+  "sequence": 3
  },
  "2026-12-28-lumberjacks": {
   "date": "2026-12-28",
@@ -377,11 +377,11 @@
   "note": "Great Lakes Invitational",
   "venue": "Van Andel Arena, Grand Rapids",
   "who": "",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/29/michigan-state-game-preview-vs-lindenwood-dec-29-gli/",
+  "cta": "Preview",
   "start": "7:00 PM",
-  "changed": "20261229T152746Z",
-  "sequence": 2
+  "changed": "20261229T214327Z",
+  "sequence": 3
  },
  "2026-12-29-michigan-tech-western-michigan": {
   "date": "2026-12-29",
@@ -393,11 +393,11 @@
   "note": "Great Lakes Invitational",
   "venue": "Van Andel Arena, Grand Rapids",
   "who": "",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/29/western-michigan-game-preview-vs-michigan-tech-dec-29-gli/",
+  "cta": "Preview",
   "start": "3:30 PM",
-  "changed": "20261229T152746Z",
-  "sequence": 2
+  "changed": "20261229T214327Z",
+  "sequence": 3
  },
  "2026-12-29-northern-michigan": {
   "date": "2026-12-29",
@@ -425,11 +425,11 @@
   "note": "",
   "venue": "Madison Square Garden, New York, N.Y.",
   "who": "",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/29/red-wings-game-preview-at-rangers-dec-29/",
+  "cta": "Preview",
   "start": "7:00 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261229T214327Z",
+  "sequence": 1
  },
  "2026-12-29-spengler-cup-u-s-collegiate-selects-vs-adler-mannheim": {
   "date": "2026-12-29",
@@ -513,19 +513,19 @@
  },
  "2026-12-29-world-juniors-switzerland-vs-czechia": {
   "date": "2026-12-29",
-  "when": "1:00 PM",
+  "when": "Final",
   "level": "World Juniors",
   "title": "Switzerland vs. Czechia",
   "tv": "NHL Network",
-  "result": "",
+  "result": "Czechia 4–1",
   "note": "Group B",
   "venue": "Rogers Place, Edmonton, Alta.",
   "who": "Red Wings prospect: Michal Orsulak (Czechia)",
   "link": "",
   "cta": "",
   "start": "1:00 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261229T214327Z",
+  "sequence": 1
  },
  "2026-12-30-firebirds": {
   "date": "2026-12-30",
