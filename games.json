@@ -257,19 +257,19 @@
  },
  "2026-12-28-lumberjacks": {
   "date": "2026-12-28",
-  "when": "7:00 PM",
+  "when": "Final",
   "level": "USHL",
   "title": "Lumberjacks vs. Youngstown Phantoms",
   "tv": "FloHockey",
-  "result": "",
+  "result": "W 5–2",
   "note": "",
   "venue": "Trinity Health Arena, Muskegon",
   "who": "",
   "link": "",
   "cta": "",
   "start": "7:00 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261229T104220Z",
+  "sequence": 1
  },
  "2026-12-28-ntdp": {
   "date": "2026-12-28",
