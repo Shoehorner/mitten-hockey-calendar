@@ -372,7 +372,7 @@
   "when": "7:00 PM",
   "level": "NCAA",
   "title": "Michigan State vs. Lindenwood",
-  "tv": "B1G+",
+  "tv": "Gray Television, B1G+",
   "result": "",
   "note": "Great Lakes Invitational",
   "venue": "Van Andel Arena, Grand Rapids",
@@ -380,15 +380,15 @@
   "link": "",
   "cta": "",
   "start": "7:00 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261229T150247Z",
+  "sequence": 1
  },
  "2026-12-29-michigan-tech-western-michigan": {
   "date": "2026-12-29",
   "when": "3:30 PM",
   "level": "NCAA",
   "title": "Michigan Tech vs. Western Michigan",
-  "tv": "Midco Sports",
+  "tv": "Gray Television",
   "result": "",
   "note": "Great Lakes Invitational",
   "venue": "Van Andel Arena, Grand Rapids",
@@ -396,8 +396,8 @@
   "link": "",
   "cta": "",
   "start": "3:30 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261229T150247Z",
+  "sequence": 1
  },
  "2026-12-29-northern-michigan": {
   "date": "2026-12-29",
@@ -548,7 +548,7 @@
   "when": "7:00 PM",
   "level": "NCAA",
   "title": "Championship: opponents TBD",
-  "tv": "",
+  "tv": "Gray Television",
   "result": "",
   "note": "Great Lakes Invitational",
   "venue": "Van Andel Arena, Grand Rapids",
@@ -556,15 +556,15 @@
   "link": "",
   "cta": "",
   "start": "7:00 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261229T150247Z",
+  "sequence": 1
  },
  "2026-12-30-ncaa-third-place-game-opponents-tbd": {
   "date": "2026-12-30",
   "when": "3:30 PM",
   "level": "NCAA",
   "title": "Third-place game: opponents TBD",
-  "tv": "",
+  "tv": "Gray Television",
   "result": "",
   "note": "Great Lakes Invitational",
   "venue": "Van Andel Arena, Grand Rapids",
@@ -572,8 +572,8 @@
   "link": "",
   "cta": "",
   "start": "3:30 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261229T150247Z",
+  "sequence": 1
  },
  "2026-12-30-northern-michigan": {
   "date": "2026-12-30",
