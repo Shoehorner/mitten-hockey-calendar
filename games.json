@@ -548,7 +548,7 @@
   "when": "7:00 PM",
   "level": "NCAA",
   "title": "Western Michigan vs. Michigan State",
-  "tv": "Gray Television, Midco Sports+",
+  "tv": "Gray Television, Midco Sports+, B1G+",
   "result": "",
   "note": "Great Lakes Invitational",
   "venue": "Van Andel Arena, Grand Rapids",
@@ -556,8 +556,8 @@
   "link": "",
   "cta": "",
   "start": "7:00 PM",
-  "changed": "20261230T034333Z",
-  "sequence": 0
+  "changed": "20261230T140351Z",
+  "sequence": 1
  },
  "2026-12-30-michigan-tech": {
   "date": "2026-12-30",
