@@ -553,11 +553,11 @@
   "note": "Great Lakes Invitational",
   "venue": "Van Andel Arena, Grand Rapids",
   "who": "",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/30/michigan-state-game-preview-vs-western-michigan-dec-30-gli-title-game/",
+  "cta": "Preview",
   "start": "7:00 PM",
-  "changed": "20261230T140351Z",
-  "sequence": 1
+  "changed": "20261230T214954Z",
+  "sequence": 2
  },
  "2026-12-30-michigan-tech": {
   "date": "2026-12-30",
@@ -585,27 +585,27 @@
   "note": "Holiday Face-Off",
   "venue": "Fiserv Forum, Milwaukee, Wis.",
   "who": "",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/30/northern-michigan-plays-arizona-state-today-for-its-first-in-season-tournament-title-since-2009-10/",
+  "cta": "Preview",
   "start": "5:00 PM",
-  "changed": "20261230T103912Z",
-  "sequence": 1
+  "changed": "20261230T214954Z",
+  "sequence": 2
  },
  "2026-12-30-spengler-cup-u-s-collegiate-selects-vs-scl-tigers": {
   "date": "2026-12-30",
-  "when": "2:15 PM",
+  "when": "Final",
   "level": "Spengler Cup",
   "title": "U.S. Collegiate Selects vs. SCL Tigers",
   "tv": "ESPN+",
-  "result": "",
+  "result": "U.S. Collegiate Selects 5–1",
   "note": "Semifinal",
   "venue": "Eisstadion Davos, Davos, Switzerland",
-  "who": "Red Wings prospect: Michael Hage (Michigan)",
+  "who": "",
   "link": "",
   "cta": "",
   "start": "2:15 PM",
-  "changed": "20261230T034333Z",
-  "sequence": 0
+  "changed": "20261230T214954Z",
+  "sequence": 1
  },
  "2026-12-30-spirit": {
   "date": "2026-12-30",
@@ -685,6 +685,22 @@
   "cta": "",
   "start": "2:00 PM",
   "changed": "20261226T213451Z",
+  "sequence": 0
+ },
+ "2026-12-31-spengler-cup-u-s-collegiate-selects-vs-fr-lunda": {
+  "date": "2026-12-31",
+  "when": "6:10 AM",
+  "level": "Spengler Cup",
+  "title": "U.S. Collegiate Selects vs. Frölunda",
+  "tv": "ESPN+",
+  "result": "",
+  "note": "Championship",
+  "venue": "Eisstadion Davos, Davos, Switzerland",
+  "who": "Red Wings prospect: Michael Hage (Michigan)",
+  "link": "",
+  "cta": "",
+  "start": "6:10 AM",
+  "changed": "20261230T214954Z",
   "sequence": 0
  },
  "2026-12-31-spirit": {
