@@ -345,27 +345,27 @@
   "note": "Empire State Holiday Invitational",
   "venue": "UBS Arena, Elmont, N.Y.",
   "who": "",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/30/ferris-state-game-recap-vs-long-island-dec-29-justin-stupka-nathan-mackie-ubs-arena/",
+  "cta": "Recap",
   "start": "7:00 PM",
-  "changed": "20261230T034333Z",
-  "sequence": 2
+  "changed": "20261230T103912Z",
+  "sequence": 3
  },
  "2026-12-29-lumberjacks": {
   "date": "2026-12-29",
-  "when": "7:00 PM",
+  "when": "Final",
   "level": "USHL",
   "title": "Lumberjacks vs. Youngstown Phantoms",
   "tv": "FloHockey",
-  "result": "",
+  "result": "L 5–4 (SO)",
   "note": "",
   "venue": "Trinity Health Arena, Muskegon",
   "who": "",
   "link": "",
   "cta": "",
   "start": "7:00 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261230T103912Z",
+  "sequence": 1
  },
  "2026-12-29-michigan-state": {
   "date": "2026-12-29",
@@ -401,19 +401,19 @@
  },
  "2026-12-29-northern-michigan": {
   "date": "2026-12-29",
-  "when": "8:30 PM",
+  "when": "Final",
   "level": "NCAA",
   "title": "Northern Michigan vs. Wisconsin",
-  "tv": "BTN+",
-  "result": "",
+  "tv": "B1G+",
+  "result": "W 2–1",
   "note": "Holiday Face-Off",
   "venue": "Fiserv Forum, Milwaukee, Wis.",
   "who": "",
-  "link": "https://mittenhockey.net/2026/12/28/northern-michigan-wisconsin-holiday-face-off-milwaukee/",
-  "cta": "Preview",
+  "link": "https://mittenhockey.net/2026/12/30/northern-michigan-game-recap-vs-wisconsin-dec-29-oliver-auyeung-ashton-holiday-face-off/",
+  "cta": "Recap",
   "start": "8:30 PM",
-  "changed": "20261228T214135Z",
-  "sequence": 1
+  "changed": "20261230T103912Z",
+  "sequence": 2
  },
  "2026-12-29-red-wings": {
   "date": "2026-12-29",
@@ -497,19 +497,19 @@
  },
  "2026-12-29-world-juniors-sweden-vs-germany": {
   "date": "2026-12-29",
-  "when": "8:30 PM",
+  "when": "Final",
   "level": "World Juniors",
   "title": "Sweden vs. Germany",
   "tv": "NHL Network",
-  "result": "",
+  "result": "Sweden 2–1",
   "note": "Group A",
   "venue": "Marchant Crane Centrium, Red Deer, Alta.",
   "who": "Red Wings prospect: Eddie Genborg (Sweden)",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/29/michigan-state-eric-nilson-sweden-germany-world-juniors/",
+  "cta": "Recap",
   "start": "8:30 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261230T103912Z",
+  "sequence": 1
  },
  "2026-12-29-world-juniors-switzerland-vs-czechia": {
   "date": "2026-12-29",
@@ -579,8 +579,8 @@
   "date": "2026-12-30",
   "when": "5:00 PM",
   "level": "NCAA",
-  "title": "Northern Michigan vs. opponent TBD",
-  "tv": "BTN+",
+  "title": "Northern Michigan vs. Arizona State",
+  "tv": "B1G+",
   "result": "",
   "note": "Holiday Face-Off",
   "venue": "Fiserv Forum, Milwaukee, Wis.",
@@ -588,8 +588,8 @@
   "link": "",
   "cta": "",
   "start": "5:00 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261230T103912Z",
+  "sequence": 1
  },
  "2026-12-30-spengler-cup-u-s-collegiate-selects-vs-scl-tigers": {
   "date": "2026-12-30",
@@ -836,7 +836,7 @@
   "when": "7:05 PM",
   "level": "NCAA",
   "title": "Lake Superior State at Air Force",
-  "tv": "",
+  "tv": "FloHockey",
   "result": "",
   "note": "",
   "venue": "Cadet Ice Arena, USAF Academy, Colo.",
@@ -844,8 +844,8 @@
   "link": "",
   "cta": "",
   "start": "7:05 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261230T103912Z",
+  "sequence": 1
  },
  "2027-01-02-lumberjacks": {
   "date": "2027-01-02",
@@ -1028,7 +1028,7 @@
   "when": "7:05 PM",
   "level": "NCAA",
   "title": "Lake Superior State at Air Force",
-  "tv": "",
+  "tv": "FloHockey",
   "result": "",
   "note": "",
   "venue": "Cadet Ice Arena, USAF Academy, Colo.",
@@ -1036,8 +1036,8 @@
   "link": "",
   "cta": "",
   "start": "7:05 PM",
-  "changed": "20261227T124122Z",
-  "sequence": 1
+  "changed": "20261230T103912Z",
+  "sequence": 2
  },
  "2027-01-03-michigan-state-ntdp": {
   "date": "2027-01-03",
@@ -1599,6 +1599,22 @@
   "changed": "20261228T104106Z",
   "sequence": 0
  },
+ "2027-01-10-firebirds": {
+  "date": "2027-01-10",
+  "when": "4:00 PM",
+  "level": "OHL",
+  "title": "Firebirds at London Knights",
+  "tv": "FloHockey",
+  "result": "",
+  "note": "",
+  "venue": "Canada Life Place, London, Ont.",
+  "who": "",
+  "link": "",
+  "cta": "",
+  "start": "4:00 PM",
+  "changed": "20261230T103912Z",
+  "sequence": 0
+ },
  "2027-01-10-griffins": {
   "date": "2027-01-10",
   "when": "4:00 PM",
@@ -1613,6 +1629,22 @@
   "cta": "",
   "start": "4:00 PM",
   "changed": "20261228T104106Z",
+  "sequence": 0
+ },
+ "2027-01-10-spirit": {
+  "date": "2027-01-10",
+  "when": "5:30 PM",
+  "level": "OHL",
+  "title": "Spirit vs. Peterborough Petes",
+  "tv": "FloHockey",
+  "result": "",
+  "note": "",
+  "venue": "Dow Event Center, Saginaw",
+  "who": "",
+  "link": "",
+  "cta": "",
+  "start": "5:30 PM",
+  "changed": "20261230T103912Z",
   "sequence": 0
  },
  "2027-01-10-walleye": {
