@@ -569,11 +569,11 @@
   "note": "Great Lakes Invitational",
   "venue": "Van Andel Arena, Grand Rapids",
   "who": "",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/31/michigan-tech-game-recap-vs-lindenwood-dec-30-tom-leppa-gli/",
+  "cta": "Recap",
   "start": "3:30 PM",
-  "changed": "20261231T034014Z",
-  "sequence": 1
+  "changed": "20261231T104040Z",
+  "sequence": 2
  },
  "2026-12-30-northern-michigan": {
   "date": "2026-12-30",
@@ -585,11 +585,11 @@
   "note": "Holiday Face-Off",
   "venue": "Fiserv Forum, Milwaukee, Wis.",
   "who": "",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/31/northern-michigan-game-recap-vs-arizona-state-dec-30-oliver-auyeung-ashton-holiday-face-off-final/",
+  "cta": "Recap",
   "start": "5:00 PM",
-  "changed": "20261231T034014Z",
-  "sequence": 3
+  "changed": "20261231T104040Z",
+  "sequence": 4
  },
  "2026-12-30-spengler-cup-u-s-collegiate-selects-vs-scl-tigers": {
   "date": "2026-12-30",
