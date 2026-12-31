@@ -649,11 +649,11 @@
   "note": "",
   "venue": "Van Andel Arena, Grand Rapids",
   "who": "",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/31/griffins-game-preview-vs-admirals-dec-31-samuel-montembeaults-conditioning-stint-nears-its-end-on-new-years-eve/",
+  "cta": "Preview",
   "start": "6:00 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261231T214115Z",
+  "sequence": 1
  },
  "2026-12-31-lumberjacks": {
   "date": "2026-12-31",
@@ -681,27 +681,27 @@
   "note": "",
   "venue": "Little Caesars Arena, Detroit",
   "who": "",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/31/red-wings-game-preview-vs-hurricanes-dec-31-the-nhls-top-team-comes-to-little-caesars-arena-on-new-years-eve/",
+  "cta": "Preview",
   "start": "2:00 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261231T214115Z",
+  "sequence": 1
  },
  "2026-12-31-spengler-cup-u-s-collegiate-selects-vs-fr-lunda": {
   "date": "2026-12-31",
-  "when": "6:10 AM",
+  "when": "Final",
   "level": "Spengler Cup",
   "title": "U.S. Collegiate Selects vs. Frölunda",
   "tv": "ESPN+",
-  "result": "",
+  "result": "U.S. Collegiate Selects 5–4",
   "note": "Championship",
   "venue": "Eisstadion Davos, Davos, Switzerland",
   "who": "Red Wings prospect: Michael Hage (Michigan)",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/31/michael-hage-returns-jayden-perron-scores-spengler-cup-final/",
+  "cta": "Recap",
   "start": "6:10 AM",
-  "changed": "20261230T214954Z",
-  "sequence": 0
+  "changed": "20261231T214115Z",
+  "sequence": 1
  },
  "2026-12-31-spirit": {
   "date": "2026-12-31",
@@ -777,11 +777,11 @@
   "note": "Group A",
   "venue": "Marchant Crane Centrium, Red Deer, Alta.",
   "who": "Red Wings prospects: Victor Plante (USA), Eddie Genborg (Sweden)",
-  "link": "",
-  "cta": "",
+  "link": "https://mittenhockey.net/2026/12/31/michigan-states-eric-nilson-faces-his-coach-and-six-teammates-tonight-as-sweden-plays-team-usa-at-world-juniors/",
+  "cta": "Preview",
   "start": "8:30 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20261231T214115Z",
+  "sequence": 1
  },
  "2027-01-01-ntdp": {
   "date": "2027-01-01",
