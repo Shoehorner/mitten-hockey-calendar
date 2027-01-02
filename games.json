@@ -785,35 +785,35 @@
  },
  "2027-01-01-ntdp": {
   "date": "2027-01-01",
-  "when": "8:05 PM",
+  "when": "Final",
   "level": "NTDP",
   "title": "NTDP U17 at Fargo Force",
   "tv": "FloHockey",
-  "result": "",
+  "result": "L 11–3",
   "note": "",
   "venue": "Scheels Arena, Fargo, N.D.",
   "who": "",
   "link": "",
   "cta": "",
   "start": "8:05 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20270102T103828Z",
+  "sequence": 1
  },
  "2027-01-01-walleye": {
   "date": "2027-01-01",
-  "when": "7:15 PM",
+  "when": "Final",
   "level": "ECHL",
   "title": "Walleye vs. Kalamazoo Wings",
   "tv": "FloHockey",
-  "result": "",
+  "result": "L 3–2 (OT)",
   "note": "",
   "venue": "Huntington Center, Toledo, Ohio",
   "who": "",
   "link": "",
   "cta": "",
   "start": "7:15 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20270102T103828Z",
+  "sequence": 1
  },
  "2027-01-02-firebirds": {
   "date": "2027-01-02",
@@ -1044,7 +1044,7 @@
   "when": "4:00 PM",
   "level": "NCAA",
   "title": "NTDP U18 at Michigan State",
-  "tv": "",
+  "tv": "B1G+",
   "result": "",
   "note": "Exhibition",
   "venue": "Munn Ice Arena, East Lansing",
@@ -1052,8 +1052,8 @@
   "link": "",
   "cta": "",
   "start": "4:00 PM",
-  "changed": "20261226T213451Z",
-  "sequence": 0
+  "changed": "20270102T103828Z",
+  "sequence": 1
  },
  "2027-01-04-red-wings": {
   "date": "2027-01-04",
